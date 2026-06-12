@@ -3,8 +3,8 @@
 <h3 align="center">Data & AI Engineer building scalable data platforms and intelligent systems</h3>
 
 <p align="center">
-I work at the intersection of <strong>Data Engineering</strong>,
-<strong>Generative AI</strong>, and <strong>MLOps</strong>, turning complex
+I work at the intersection of <strong>Data Engineering</strong>, and 
+<strong>Generative AI</strong>, turning complex
 data and AI workflows into reliable, cost-effective products.
 </p>
 
